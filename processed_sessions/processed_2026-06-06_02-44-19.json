@@ -1,0 +1,350 @@
+{
+    "ehr_submission": true,
+    "session_id": "2026-06-06_02-44-19",
+    "total_rounds": 5,
+    "generated_at": "2026-06-06T02:46:16.121356",
+    "pipeline_version": "LangGraph MultiRound v2.0",
+    "llm": "llama-3.3-70b-versatile",
+    "review": {
+        "approved": true,
+        "reviewed_by": "Auto-Review Agent",
+        "review_time": "2026-06-06T02:46:16.121356",
+        "action": "flagged_escalation_required",
+        "completeness": 0.2,
+        "confidence": "medium",
+        "red_flags": [
+            "Chest pain"
+        ],
+        "escalation": true,
+        "all_tests": [
+            {
+                "test": "Complete Blood Count (CBC)",
+                "urgency": "STAT",
+                "reason": "Evaluate for acute infection or inflammation",
+                "group": "laboratory"
+            },
+            {
+                "test": "Troponin",
+                "urgency": "STAT",
+                "reason": "Assess for myocardial infarction",
+                "group": "laboratory"
+            },
+            {
+                "test": "Electrolyte panel",
+                "urgency": "urgent",
+                "reason": "Evaluate for electrolyte imbalances",
+                "group": "laboratory"
+            },
+            {
+                "test": "Coagulation studies",
+                "urgency": "urgent",
+                "reason": "Assess for coagulopathy",
+                "group": "laboratory"
+            },
+            {
+                "test": "Chest X-ray",
+                "urgency": "STAT",
+                "reason": "Evaluate for pulmonary causes of chest pain",
+                "group": "imaging"
+            },
+            {
+                "test": "Echocardiogram",
+                "urgency": "urgent",
+                "reason": "Assess for cardiac causes of chest pain",
+                "group": "imaging"
+            },
+            {
+                "test": "Electrocardiogram (ECG)",
+                "urgency": "STAT",
+                "reason": "Evaluate for cardiac arrhythmias or ischemia",
+                "group": "cardiac"
+            }
+        ]
+    },
+    "clinical_form": {
+        "patient_info": {
+            "name": "Yawla",
+            "age": "",
+            "gender": "",
+            "address": "",
+            "contact": ""
+        },
+        "chief_complaint": "chest pain",
+        "history_of_present_illness": "",
+        "diagnoses": [],
+        "differential_diagnoses": [],
+        "symptoms": [
+            "Thoracic Pain",
+            "Thoracic Disorder"
+        ],
+        "duration": "one week",
+        "onset": "",
+        "severity": "",
+        "vitals": {
+            "BP": "",
+            "HR": "",
+            "Temp": "",
+            "Weight": "",
+            "SpO2": ""
+        },
+        "allergies": [],
+        "current_medications": [
+            "Acetaminophen"
+        ],
+        "medical_history": [],
+        "family_history": [],
+        "social_history": {
+            "smoking": "",
+            "alcohol": "",
+            "occupation": ""
+        },
+        "review_of_systems": [],
+        "doctor_notes": "",
+        "follow_up": "",
+        "lifestyle_advice": [],
+        "validation": {
+            "completeness_score": 0.2,
+            "missing_fields": [
+                "age",
+                "gender",
+                "address",
+                "contact",
+                "history_of_present_illness",
+                "onset",
+                "severity",
+                "vitals",
+                "medical_history",
+                "family_history",
+                "social_history",
+                "review_of_systems",
+                "doctor_notes",
+                "follow_up",
+                "lifestyle_advice"
+            ],
+            "confidence": "medium"
+        }
+    },
+    "test_decision": {
+        "red_flags_detected": [
+            "Chest pain"
+        ],
+        "escalation_required": true,
+        "test_groups": {
+            "laboratory": [
+                {
+                    "test": "Complete Blood Count (CBC)",
+                    "urgency": "STAT",
+                    "reason": "Evaluate for acute infection or inflammation",
+                    "group": "laboratory"
+                },
+                {
+                    "test": "Troponin",
+                    "urgency": "STAT",
+                    "reason": "Assess for myocardial infarction",
+                    "group": "laboratory"
+                },
+                {
+                    "test": "Electrolyte panel",
+                    "urgency": "urgent",
+                    "reason": "Evaluate for electrolyte imbalances",
+                    "group": "laboratory"
+                },
+                {
+                    "test": "Coagulation studies",
+                    "urgency": "urgent",
+                    "reason": "Assess for coagulopathy",
+                    "group": "laboratory"
+                }
+            ],
+            "imaging": [
+                {
+                    "test": "Chest X-ray",
+                    "urgency": "STAT",
+                    "reason": "Evaluate for pulmonary causes of chest pain",
+                    "group": "imaging"
+                },
+                {
+                    "test": "Echocardiogram",
+                    "urgency": "urgent",
+                    "reason": "Assess for cardiac causes of chest pain",
+                    "group": "imaging"
+                }
+            ],
+            "cardiac": [
+                {
+                    "test": "Electrocardiogram (ECG)",
+                    "urgency": "STAT",
+                    "reason": "Evaluate for cardiac arrhythmias or ischemia",
+                    "group": "cardiac"
+                }
+            ],
+            "other": []
+        },
+        "total_tests": 7,
+        "clinical_reasoning": "The patient presents with chest pain, which is a red flag symptom that requires immediate attention. The patient's use of acetaminophen (Panadol) for one week suggests that the pain is persistent and may be related to an underlying cardiac or pulmonary condition. The ordered tests are aimed at evaluating for acute coronary syndrome, pulmonary embolism, and other cardiac or pulmonary causes of chest pain.",
+        "priority_summary": "The patient requires immediate evaluation and management due to the presence of chest pain, which is a high-risk symptom. The ordered tests should be performed on a STAT or urgent basis to facilitate prompt diagnosis and treatment."
+    },
+    "all_tests": [
+        {
+            "test": "Complete Blood Count (CBC)",
+            "urgency": "STAT",
+            "reason": "Evaluate for acute infection or inflammation",
+            "group": "laboratory"
+        },
+        {
+            "test": "Troponin",
+            "urgency": "STAT",
+            "reason": "Assess for myocardial infarction",
+            "group": "laboratory"
+        },
+        {
+            "test": "Electrolyte panel",
+            "urgency": "urgent",
+            "reason": "Evaluate for electrolyte imbalances",
+            "group": "laboratory"
+        },
+        {
+            "test": "Coagulation studies",
+            "urgency": "urgent",
+            "reason": "Assess for coagulopathy",
+            "group": "laboratory"
+        },
+        {
+            "test": "Chest X-ray",
+            "urgency": "STAT",
+            "reason": "Evaluate for pulmonary causes of chest pain",
+            "group": "imaging"
+        },
+        {
+            "test": "Echocardiogram",
+            "urgency": "urgent",
+            "reason": "Assess for cardiac causes of chest pain",
+            "group": "imaging"
+        },
+        {
+            "test": "Electrocardiogram (ECG)",
+            "urgency": "STAT",
+            "reason": "Evaluate for cardiac arrhythmias or ischemia",
+            "group": "cardiac"
+        }
+    ],
+    "raw_extractions": {
+        "entities": {
+            "chief_complaint": "chest pain",
+            "symptoms": [
+                "chest pain",
+                "chest related issues"
+            ],
+            "duration": [
+                "one week"
+            ],
+            "onset": "",
+            "severity": "",
+            "medications": [
+                "Panadol"
+            ],
+            "dosage": [],
+            "allergies": [],
+            "vitals": {
+                "BP": "",
+                "HR": "",
+                "Temp": "",
+                "Weight": "",
+                "SpO2": ""
+            },
+            "diagnoses": [],
+            "medical_history": [],
+            "family_history": [],
+            "social_history": {
+                "smoking": "",
+                "alcohol": "",
+                "occupation": ""
+            },
+            "review_of_systems": [],
+            "tests_mentioned": []
+        },
+        "coreferences": {
+            "resolutions": [
+                {
+                    "round": 3,
+                    "original": "your problems",
+                    "resolved": "chest pain and chest related issues",
+                    "context": "Patient described their health issues"
+                },
+                {
+                    "round": 4,
+                    "original": "your medicine",
+                    "resolved": "Panadol",
+                    "context": "Patient mentioned the medication they use"
+                },
+                {
+                    "round": 5,
+                    "original": "your pen",
+                    "resolved": "Panadol",
+                    "context": "Patient mentioned the medication they have been using for one week"
+                },
+                {
+                    "round": 1,
+                    "original": "it",
+                    "resolved": "none, greeting",
+                    "context": "Patient and doctor exchanged greetings"
+                },
+                {
+                    "round": 2,
+                    "original": "your name",
+                    "resolved": "Yawla",
+                    "context": "Patient introduced themselves"
+                },
+                {
+                    "round": 3,
+                    "original": "I",
+                    "resolved": "Yawla",
+                    "context": "Patient described their health issues"
+                },
+                {
+                    "round": 4,
+                    "original": "I",
+                    "resolved": "Yawla",
+                    "context": "Patient mentioned the medication they use"
+                },
+                {
+                    "round": 5,
+                    "original": "I",
+                    "resolved": "Yawla",
+                    "context": "Patient mentioned the duration of using the medication"
+                }
+            ],
+            "clarified_transcript": "[Round 1] Doctor: Hello Doctor, Hello, Asalamualaikum. [Round 1] Patient: Wa alaikum salam wa alaikum salam doctor. [Round 2] Doctor: Please tell me your name, Yawla. [Round 2] Patient: My name is Yawla. [Round 3] Doctor: Please tell me your problems, such as chest pain and chest related issues. [Round 3] Patient: Doctor, I, Yawla, have chest pain, chest related issues like pain. [Round 4] Doctor: What medication do you, Yawla, use? [Round 4] Patient: I, Yawla, use Panadol. [Round 5] Doctor: How long have you, Yawla, had this medication, Panadol? [Round 5] Patient: I, Yawla, have had this Panadol for one week."
+        },
+        "normalizations": {
+            "normalizations": [
+                {
+                    "original": "chest pain",
+                    "standardized": "Thoracic Pain",
+                    "icd10": "R07.1"
+                },
+                {
+                    "original": "chest related issues",
+                    "standardized": "Thoracic Disorder",
+                    "icd10": "R07"
+                },
+                {
+                    "original": "Panadol",
+                    "standardized": "Acetaminophen",
+                    "icd10": ""
+                }
+            ],
+            "normalized_entities": {
+                "symptoms": [
+                    "Thoracic Pain",
+                    "Thoracic Disorder"
+                ],
+                "diagnoses": [],
+                "tests": [],
+                "medications": [
+                    "Acetaminophen"
+                ]
+            }
+        }
+    }
+}

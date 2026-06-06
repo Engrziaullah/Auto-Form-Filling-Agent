@@ -1,0 +1,26 @@
+# API Keys — never commit this
+.env
+
+# Vosk Model (too large for GitHub — download separately)
+model/
+
+# Auto-generated output folders
+sessions/
+processed_sessions/
+prescriptions/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Font files
+*.ttf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

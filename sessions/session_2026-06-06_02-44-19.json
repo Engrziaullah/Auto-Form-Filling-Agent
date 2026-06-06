@@ -1,0 +1,65 @@
+{
+    "session": "2026-06-06_02-44-19",
+    "pairs": [
+        {
+            "question": {
+                "person": "Doctor",
+                "text": "Hello Doctor, Hello, Asalamualaikum",
+                "time": "2026-06-06T02:44:28.483825"
+            },
+            "answer": {
+                "person": "Patient",
+                "text": "Wa alaikum salam wa alaikum salam doctor",
+                "time": "2026-06-06T02:44:36.091505"
+            }
+        },
+        {
+            "question": {
+                "person": "Doctor",
+                "text": "Please tell me your name patient",
+                "time": "2026-06-06T02:44:50.401772"
+            },
+            "answer": {
+                "person": "Patient",
+                "text": "My name is Yawla.",
+                "time": "2026-06-06T02:44:56.442091"
+            }
+        },
+        {
+            "question": {
+                "person": "Doctor",
+                "text": "Please tell me your problems.",
+                "time": "2026-06-06T02:45:04.719242"
+            },
+            "answer": {
+                "person": "Patient",
+                "text": "Doctor, I have chest pain, chest related issues like pain,",
+                "time": "2026-06-06T02:45:14.784843"
+            }
+        },
+        {
+            "question": {
+                "person": "Doctor",
+                "text": "What you use your medicine",
+                "time": "2026-06-06T02:45:23.679019"
+            },
+            "answer": {
+                "person": "Patient",
+                "text": "I use Panadol",
+                "time": "2026-06-06T02:45:31.349160"
+            }
+        },
+        {
+            "question": {
+                "person": "Doctor",
+                "text": "your pen you have pen for how many days",
+                "time": "2026-06-06T02:45:51.912894"
+            },
+            "answer": {
+                "person": "Patient",
+                "text": "I have this pen for one week.",
+                "time": "2026-06-06T02:45:58.756212"
+            }
+        }
+    ]
+}

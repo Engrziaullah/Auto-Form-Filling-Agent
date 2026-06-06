@@ -1,0 +1,7 @@
+vosk
+sounddevice
+numpy
+groq
+langgraph
+pillow
+python-dotenv
