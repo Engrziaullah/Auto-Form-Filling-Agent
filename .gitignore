@@ -1,0 +1,26 @@
+# API keys / secrets — never commit
+.env
+
+# Vosk / speech model (large binary assets — download separately)
+model/
+
+# Auto-generated output folders (created at runtime by app.py / pipeline.py)
+sessions/
+processed_sessions/
+prescriptions/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
